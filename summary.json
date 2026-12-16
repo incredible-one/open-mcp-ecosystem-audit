@@ -1,0 +1,60 @@
+{
+  "total_dedicated_mcp_servers": 1464,
+  "verified_date": "2026-12-16",
+  "owner_type": {
+    "User": 987,
+    "Organization": 477
+  },
+  "maintenance_bucket": {
+    "Active (<=30d)": 566,
+    "Dormant (>180d)": 511,
+    "Recent (31-90d)": 167,
+    "Stale (91-180d)": 126,
+    "Archived": 94
+  },
+  "stale_or_dormant_over_90d": 731,
+  "dormant_over_180d": 605,
+  "license": {
+    "MIT": 939,
+    "Apache-2.0": 195,
+    "NONE": 174,
+    "CUSTOM/NOASSERTION": 64,
+    "GPL-3.0": 24,
+    "AGPL-3.0": 23,
+    "MPL-2.0": 10,
+    "BSD-3-Clause": 8,
+    "GPL-2.0": 6,
+    "ISC": 5
+  },
+  "no_license_count": 174,
+  "language": {
+    "Python": 552,
+    "TypeScript": 511,
+    "JavaScript": 144,
+    "Go": 66,
+    "Unspecified": 46,
+    "Rust": 30,
+    "C#": 25,
+    "Java": 18,
+    "C++": 12,
+    "PHP": 9
+  },
+  "category": {
+    "Other / General Utility": 744,
+    "Developer, Code, Browser & DevOps": 288,
+    "Search, Web, Docs & Knowledge": 145,
+    "Design, Media, 3D, Geo & Smart Home": 78,
+    "Business, Finance, Marketing, CRM & ERP": 65,
+    "Databases & Data Warehouses": 57,
+    "Communication & Social": 52,
+    "Crypto, Stocks & Market Data": 35
+  },
+  "top100_security": {
+    "sample_size": 100,
+    "has_security_md": 44,
+    "mentions_stdio_local": 82,
+    "mentions_remote_http_sse": 86,
+    "mentions_oauth": 34,
+    "mentions_static_api_key_or_env": 63
+  }
+}
