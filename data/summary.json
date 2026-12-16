@@ -1,0 +1,75 @@
+{
+  "total_dedicated_mcp_servers": 6713,
+  "verified_date": "2026-12-16",
+  "owner_type": {
+    "User": 4948,
+    "Organization": 1765
+  },
+  "maintenance_bucket": {
+    "Dormant (>180d)": 3156,
+    "Active (<=30d)": 1866,
+    "Recent (31-90d)": 776,
+    "Stale (91-180d)": 627,
+    "Archived": 288
+  },
+  "stale_or_dormant_over_90d": 4071,
+  "dormant_over_180d": 3444,
+  "license": {
+    "MIT": 3841,
+    "NONE": 1488,
+    "Apache-2.0": 732,
+    "CUSTOM/NOASSERTION": 302,
+    "GPL-3.0": 116,
+    "AGPL-3.0": 83,
+    "BSD-3-Clause": 32,
+    "ISC": 30,
+    "MPL-2.0": 21,
+    "MIT-0": 16,
+    "GPL-2.0": 14,
+    "Unlicense": 13
+  },
+  "no_license_count": 1488,
+  "language": {
+    "Python": 2477,
+    "TypeScript": 2263,
+    "JavaScript": 789,
+    "Go": 308,
+    "Unspecified": 203,
+    "Rust": 145,
+    "C#": 129,
+    "Java": 105,
+    "HTML": 38,
+    "PHP": 38,
+    "C++": 33,
+    "Shell": 26
+  },
+  "category": {
+    "Other / Niche Utility": 2694,
+    "Developer, Code, Browser & DevOps": 1733,
+    "Search, Web, Docs & Knowledge": 840,
+    "Design, Media, 3D & Smart Home": 351,
+    "Business, Finance, CRM & ERP": 348,
+    "Databases & Data Warehouses": 310,
+    "Communication & Social": 248,
+    "Crypto, Stocks & Market Data": 189
+  },
+  "top500_security": {
+    "sample_size": 500,
+    "has_security_md": 144,
+    "missing_security_md": 356,
+    "mentions_stdio_local": 388,
+    "mentions_remote_http_sse": 404,
+    "mentions_oauth": 120,
+    "mentions_static_api_key_or_env": 296
+  },
+  "top100_security": {
+    "sample_size": 100,
+    "has_security_md": 43,
+    "mentions_oauth": 31,
+    "mentions_static_api_key_or_env": 64
+  },
+  "top500_overlaps": {
+    "both_oauth_and_static_key": 93,
+    "both_stdio_and_remote": 325
+  }
+}
